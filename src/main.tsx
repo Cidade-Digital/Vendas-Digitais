@@ -4,12 +4,14 @@ import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom"
 import "./index.css";
 import AdminDashboard from "./pages/AdminDashboard";
 import CrmFamiliaLanding from "./pages/landing/CrmFamiliaLanding";
+import LavaJatoSelfServiceLanding from "./pages/landing/LavaJatoSelfServiceLanding";
 
 const router = createBrowserRouter(
   [
     { path: "/", element: <Navigate to="/admin" replace /> },
     { path: "/admin", element: <AdminDashboard /> },
     { path: "/lp/crm-familia", element: <CrmFamiliaLanding /> },
+    { path: "/lp/lava-jato-self-service", element: <LavaJatoSelfServiceLanding /> },
   ],
   // Mesmo valor do `base` no vite.config.ts (sem a barra final).
   { basename: import.meta.env.BASE_URL.replace(/\/$/, "") }

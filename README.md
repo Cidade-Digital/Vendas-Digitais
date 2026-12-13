@@ -18,6 +18,9 @@ npm run dev
 
 - Painel Admin: `/admin`
 - Landing CRM Família: `/lp/crm-familia`
+- Landing + plano de negócio Lava-Jato Self-Service: `/lp/lava-jato-self-service`
+
+Produção (Vercel): https://vendasdigitais.institutohernandes.com.br — ver [DEPLOY.md](DEPLOY.md).
 
 ## Estrutura de arquivos
 ```

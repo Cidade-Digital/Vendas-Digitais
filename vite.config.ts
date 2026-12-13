@@ -1,10 +1,10 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// Publicado em institutohernandes.org/vendas/ (subpasta public_html/vendas).
-// Se um dia mudar para domínio/subdomínio na raiz, volte base para "/".
+// Publicado na Vercel em vendasdigitais.institutohernandes.com.br (raiz do subdomínio).
+// Para publicar numa subpasta, defina BASE_PATH (ex.: BASE_PATH=/vendas/) no build.
 export default defineConfig({
-  base: "/vendas/",
+  base: process.env.BASE_PATH || "/",
   plugins: [react()],
   build: {
     outDir: "dist",
