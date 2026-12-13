@@ -31,16 +31,20 @@ O schema pronto para a opção Supabase está em [`db/schema.sql`](db/schema.sql
 
 ## 2. Deploy na Vercel
 
-O projeto Vercel `vendas-digitais` está ligado ao repositório GitHub
-`Cidade-Digital/Vendas-Digitais`. **Todo `git push` na `main` publica em produção**;
-outras branches geram um link de preview.
+Projeto Vercel: `vendas-digitais` (endereço provisório https://vendas-digitais-beta.vercel.app).
+
+Por enquanto o deploy é feito pela linha de comando (`vercel deploy --prod`), porque a
+Vercel ainda não tem acesso à organização `Cidade-Digital` no GitHub. Para ter deploy
+automático a cada `git push` na `main`: GitHub → Settings da organização → GitHub Apps →
+Vercel → liberar o repositório `Vendas-Digitais`; depois, na Vercel, projeto →
+Settings → Git → conectar o repositório.
 
 A Vercel detecta o Vite e roda `npm run build`, publicando `dist/`.
 O [`vercel.json`](vercel.json) faz:
 - rotas do SPA (`/admin`, `/lp/...`) caírem no `index.html`;
 - cache longo dos arquivos em `/assets` (têm hash no nome).
 
-Deploy manual pela linha de comando (opcional):
+Deploy pela linha de comando:
 ```bash
 vercel --prod
 ```
@@ -58,12 +62,15 @@ Vercel → projeto → **Settings → Environment Variables**:
 
 ## 3. Domínio
 
-O domínio `institutohernandes.com.br` já está na conta Vercel, com DNS em
-provedor externo. Para o subdomínio funcionar, o DNS precisa de:
+O domínio `institutohernandes.com.br` está na conta Vercel, mas o DNS fica no
+Registro.br. O subdomínio já foi adicionado ao projeto; falta criar no
+Registro.br (Painel → domínio → DNS → Editar zona) o registro:
 
 | Tipo | Nome | Valor |
 |---|---|---|
-| CNAME | `vendasdigitais` | `cname.vercel-dns.com` |
+| A | `vendasdigitais` | `76.76.21.21` |
+
+(É o mesmo IP usado por `biblioteca.institutohernandes.com.br`.)
 
 O SSL é emitido automaticamente pela Vercel depois que o DNS propaga.
 
