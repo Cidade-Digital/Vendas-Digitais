@@ -5,6 +5,7 @@ import "./index.css";
 import AdminDashboard from "./pages/AdminDashboard";
 import CrmFamiliaLanding from "./pages/landing/CrmFamiliaLanding";
 import LavaJatoSelfServiceLanding from "./pages/landing/LavaJatoSelfServiceLanding";
+import LavaJatoEnxutoLanding from "./pages/landing/LavaJatoEnxutoLanding";
 
 const router = createBrowserRouter(
   [
@@ -12,6 +13,7 @@ const router = createBrowserRouter(
     { path: "/admin", element: <AdminDashboard /> },
     { path: "/lp/crm-familia", element: <CrmFamiliaLanding /> },
     { path: "/lp/lava-jato-self-service", element: <LavaJatoSelfServiceLanding /> },
+    { path: "/lp/lava-jato-enxuto", element: <LavaJatoEnxutoLanding /> },
   ],
   // Mesmo valor do `base` no vite.config.ts (sem a barra final).
   { basename: import.meta.env.BASE_URL.replace(/\/$/, "") }

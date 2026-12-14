@@ -5,6 +5,7 @@ Endereço: **https://novosnegocios.institutohernandes.com.br**
 - Painel admin: `/admin`
 - Landing CRM Família: `/lp/crm-familia`
 - Landing + plano de negócio Lava-Jato Self-Service: `/lp/lava-jato-self-service`
+- Plano 2 Lava-Jato enxuto (R$ 25 mil, pórtico locado): `/lp/lava-jato-enxuto`
 
 ## 1. Tem banco de dados? Onde fica?
 

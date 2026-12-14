@@ -19,6 +19,7 @@ npm run dev
 - Painel Admin: `/admin`
 - Landing CRM Família: `/lp/crm-familia`
 - Landing + plano de negócio Lava-Jato Self-Service: `/lp/lava-jato-self-service`
+- Plano 2 Lava-Jato enxuto (R$ 25 mil, pórtico locado): `/lp/lava-jato-enxuto`
 
 Produção (Vercel): https://novosnegocios.institutohernandes.com.br — ver [DEPLOY.md](DEPLOY.md).
 
