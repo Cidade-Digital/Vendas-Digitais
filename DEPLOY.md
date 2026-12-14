@@ -1,6 +1,6 @@
 # Deploy — Vendas Digitais (Vercel / institutohernandes.com.br)
 
-Endereço: **https://vendasdigitais.institutohernandes.com.br**
+Endereço: **https://negocios.institutohernandes.com.br**
 
 - Painel admin: `/admin`
 - Landing CRM Família: `/lp/crm-familia`
@@ -54,7 +54,7 @@ Vercel → projeto → **Settings → Environment Variables**:
 
 | Variável | Valor |
 |---|---|
-| `VITE_PUBLIC_BASE_URL` | `https://vendasdigitais.institutohernandes.com.br` |
+| `VITE_PUBLIC_BASE_URL` | `https://negocios.institutohernandes.com.br` |
 | `VITE_SUPABASE_URL` | (só quando conectar o banco) |
 | `VITE_SUPABASE_ANON_KEY` | (só quando conectar o banco) |
 
@@ -68,7 +68,7 @@ Registro.br (Painel → domínio → DNS → Editar zona) o registro:
 
 | Tipo | Nome | Valor |
 |---|---|---|
-| A | `vendasdigitais` | `76.76.21.21` |
+| A | `negocios` | `76.76.21.21` |
 
 (É o mesmo IP usado por `biblioteca.institutohernandes.com.br`.)
 
